@@ -1,0 +1,71 @@
+Artefatos do Scrum
+
+1. Em um projeto escolar, a turma possui uma lista grande com ideias, tarefas, melhorias e correções, organizada por prioridade. Durante o planejamento, apenas parte dessa lista é escolhida para a rodada atual. Qual alternativa interpreta corretamente essa situação?
+
+a) A lista grande é o Product Backlog, e a parte escolhida para a rodada atual é o Sprint Backlog
+b) A lista grande é o Sprint Backlog, e a parte escolhida para a rodada atual é o Product Increment
+c) A lista grande é o incremento, e a parte escolhida é o backlog refinado
+d) A lista grande é o resultado final, e a parte escolhida é apenas uma reunião de acompanhamento
+
+2. Os slides afirmam que backlog não é uma lista feita de qualquer jeito. Qual conclusão está mais alinhada com essa ideia?
+
+a) O backlog precisa ter ordem e sentido, para ajudar a equipe a enxergar e organizar o trabalho
+b) O backlog serve apenas para registrar tarefas concluídas, sem necessidade de prioridade
+c) O backlog deve conter somente tarefas técnicas, excluindo ideias e melhorias
+d) O backlog é apenas um lembrete informal, sem influência real no projeto
+
+3. Uma equipe tenta colocar todas as tarefas do projeto dentro da mesma Sprint, sem selecionar um foco para aquele momento. Com base nos slides, qual artefato está sendo mal compreendido?
+
+a) O Sprint Backlog, que deveria representar apenas o pedaço do trabalho escolhido para a Sprint atual
+b) O Product Increment, que deveria representar toda a lista geral do projeto
+c) O Product Backlog, que deveria conter apenas tarefas já terminadas
+d) O backlog refinado, que deveria substituir completamente a Sprint
+
+4. Em uma feira escolar, a lista geral do projeto inclui: definir tema, reservar sala, fazer cartaz, montar lista de materiais, ensaiar apresentação e divulgar nas redes da escola. Segundo os slides, quem cuida mais diretamente dessa lista?
+
+a) O responsável pelo projeto (Product Owner)
+b) O Scrum Master, porque ele executa o trabalho principal
+c) Os stakeholders, porque recebem o resultado da Sprint
+d) A revisão da Sprint, porque nela surgem todas as tarefas futuras
+
+5. Qual alternativa descreve melhor a diferença entre Product Backlog e Sprint Backlog?
+
+a) O Product Backlog é a lista geral e priorizada do projeto; o Sprint Backlog é a lista curta do que será feito agora
+b) O Product Backlog é a lista de tarefas concluídas; o Sprint Backlog é a lista de todas as ideias futuras
+c) O Product Backlog é uma reunião; o Sprint Backlog é um papel do Scrum
+d) O Product Backlog pertence apenas ao Scrum Master; o Sprint Backlog pertence apenas aos stakeholders
+
+6. Uma equipe termina a Sprint dizendo que teve boas discussões, novas ideias e excelente alinhamento, mas não apresenta nada concreto que possa ser mostrado, usado ou experimentado. Segundo os slides, o que faltou?
+
+a) Faltou um incremento no produto, isto é, uma parte pronta o suficiente para ser vista e experimentada
+b) Faltou transformar o Sprint Backlog em uma reunião diária
+c) Faltou encerrar o Product Backlog, pois ele só deve existir até a metade do projeto
+d) Faltou trocar o Product Owner, já que o incremento sempre é responsabilidade exclusiva dele
+
+7. Os slides mostram que o backlog do produto pode conter tarefas, ideias, melhorias e correções. O que isso revela sobre esse artefato?
+
+a) Ele reúne de forma ampla tudo o que pode ser necessário ao projeto, e não apenas tarefas isoladas de execução imediata
+b) Ele serve apenas para registrar correções de erros encontrados após a Sprint
+c) Ele deve conter somente o que já foi aprovado e concluído pela equipe
+d) Ele existe apenas no início do projeto e deixa de ser útil depois da primeira Sprint
+
+8. Em relação ao incremento no produto, qual alternativa expressa melhor o que os slides defendem?
+
+a) O incremento é o resultado da rodada, uma parte concreta do produto que já está pronta o suficiente para ser mostrada, usada ou entregue
+b) O incremento é apenas o produto totalmente finalizado, sem aceitar entregas parciais
+c) O incremento é a intenção futura da equipe de fazer algo útil
+d) O incremento é o conjunto de prioridades definidas antes da Sprint começar
+
+9. A equipe olha para a lista geral do projeto e escolhe o que deve entrar na Sprint atual. De acordo com os slides, quem faz essa escolha a partir do backlog do produto?
+
+a) A equipe
+b) O dono do produto, sozinho
+c) O Scrum Master, sozinho
+d) Os interessados no produto, em votação final
+
+10. Qual situação abaixo representa melhor o uso correto dos artefatos do Scrum em um projeto escolar?
+
+a) A turma mantém uma lista geral priorizada do projeto, escolhe apenas parte dela para a Sprint atual e termina a rodada com algo concreto, como um cartaz pronto ou um protótipo funcional
+b) A turma cria apenas uma lista única sem prioridade, tenta fazer tudo ao mesmo tempo e considera suficiente terminar a Sprint com promessas de melhoria
+c) A turma usa o Sprint Backlog como lista de tudo o que poderá existir no projeto inteiro, deixando o Product Backlog vazio
+d) A turma considera que o incremento é apenas uma nova tarefa adicionada à lista, mesmo que nada esteja pronto para mostrar

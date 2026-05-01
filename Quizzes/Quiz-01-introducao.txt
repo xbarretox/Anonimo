@@ -1,0 +1,201 @@
+Introdução ao Scrum
+
+1. Qual é a ideia central ao analisar o fracasso de projetos grandes, como o do FBI?
+
+a) O problema principal muitas vezes não é falta de esforço ou inteligência, mas um modo de trabalho ruim
+b) O principal problema dos projetos é sempre a falta de tecnologia moderna
+c) Projetos só fracassam quando não há dinheiro suficiente para contratar mais gente
+d) O erro central foi o FBI ter começado o projeto sem nenhuma documentação
+
+2. Por que o sistema antigo do FBI era especialmente problemático?
+
+a) Porque dificultava encontrar, compartilhar e conectar informações importantes no momento certo
+b) Porque era um sistema bonito, mas muito caro de manter esteticamente
+c) Porque funcionava rápido demais e gerava excesso de dados para os agentes
+d) Porque usava papel em alguns processos, embora o principal problema fosse apenas o custo do papel
+
+3. Qual é o grande risco de confiar demais em cronogramas detalhados e gráficos de Gantt?
+
+a) Eles passam sensação de controle, mas costumam estar errados porque a realidade muda
+b) Eles são inúteis apenas em projetos pequenos, embora funcionem perfeitamente em projetos grandes
+c) Eles impedem completamente qualquer tipo de planejamento inicial
+d) Eles são problemáticos só quando feitos à mão, mas deixam de ser um problema quando feitos no computador
+
+4. O que melhor resume a lógica de inspecionar e adaptar?
+
+a) Parar em intervalos curtos para revisar o que foi feito e ajustar o próximo passo
+b) Planejar tudo com muito detalhe logo no começo e evitar mudanças no meio
+c) Trabalhar continuamente até o final para só então avaliar a qualidade do resultado
+d) Corrigir apenas os erros técnicos, sem questionar se o grupo está construindo a coisa certa
+
+5. Por que priorizar é tão importante em um projeto?
+
+a) Porque nem tudo tem o mesmo valor, então o time deve fazer primeiro o que gera mais resultado
+b) Porque priorizar significa escolher as tarefas mais fáceis e deixar as difíceis para o final
+c) Porque priorizar permite eliminar toda a necessidade de planejamento
+d) Porque priorizar serve para garantir que 100% das funcionalidades sejam entregues logo no primeiro ciclo
+
+6. A mudança defendida pelo Scrum não é apenas técnica, mas também mental. Qual alternativa expressa melhor essa mudança de mentalidade?
+
+a) Sair da lógica de tentar controlar tudo antecipadamente e entrar na lógica de aprender continuamente com entregas parciais, revisão frequente e adaptação
+b) Sair da lógica de dividir o trabalho em etapas e entrar na lógica de executar tudo ao mesmo tempo para ganhar velocidade
+c) Sair da lógica de revisar o processo e entrar na lógica de confiar mais nas pessoas experientes do que em evidências concretas do andamento
+d) Sair da lógica de planejamento inicial e entrar na lógica de mudanças constantes, mesmo quando o que foi construído está funcionando bem
+
+7. Qual alternativa descreve melhor a função dos Sprints?
+
+a) São ciclos curtos de trabalho com planejamento, execução, demonstração e aprendizado sobre como melhorar
+b) São fases longas em que a equipe tenta terminar o projeto inteiro antes de mostrar qualquer resultado
+c) São reuniões rápidas que substituem todo o trabalho técnico da equipe
+d) São ciclos curtos que servem apenas para dividir tarefas, mas sem revisar a forma como o grupo trabalhou
+
+8. Qual alternativa mostra melhor por que descobrir erros cedo é estrategicamente superior a descobri-los apenas no fim?
+
+a) Porque erros identificados cedo ainda podem ser corrigidos com menor custo, menor desperdício e menor risco de comprometer todo o projeto
+b) Porque erros descobertos no fim tendem a ser menores, já que o grupo teve mais tempo para trabalhar antes de avaliá-los
+c) Porque identificar erros cedo elimina totalmente a necessidade de priorizar tarefas, já que o projeto se corrige sozinho
+d) Porque descobrir erros cedo serve apenas para melhorar a comunicação interna, mas não altera de modo relevante o resultado final
+
+9. No caso do FBI, por que as demonstrações frequentes do produto foram tão importantes?
+
+a) Porque mostravam algo real funcionando para usuários e interessados, aumentando transparência e confiança
+b) Porque substituíam totalmente a necessidade de qualquer conversa entre a equipe e os usuários
+c) Porque eram úteis apenas para impressionar a direção, mesmo quando o produto ainda não estava funcional
+d) Porque serviam para apresentar relatórios detalhados em vez de mostrar uma parte real do sistema
+
+10. Qual conclusão mais combina com a proposta do Scrum?
+
+a) Trabalhar melhor é aprender mais cedo com o que está sendo feito e corrigir a rota antes que o erro cresça
+b) Trabalhar melhor é planejar o máximo possível para evitar qualquer adaptação futura
+c) Trabalhar melhor é aumentar o número de pessoas no projeto sempre que o prazo apertar
+d) Trabalhar melhor é dividir o projeto em partes, mas manter cada parte isolada, sem feedback dos usuários
+
+
+
+
+
+= = = = 
+
+1) Qual era um dos principais problemas no modo antigo de trabalho do FBI?
+A) A informação circulava de forma lenta, manual e fragmentada
+B) Havia computadores demais para poucos agentes
+C) O sistema era moderno demais para o tamanho da equipe
+D) Os agentes usavam software avançado em excesso
+
+2) O que a aula sugere sobre o uso da informação no FBI antes da modernização?
+A) Havia dados importantes, mas eles não eram integrados a tempo
+B) Não existia nenhuma informação disponível nas bases do FBI
+C) O problema era apenas a ausência de internet rápida
+D) A dificuldade era somente de treinamento individual dos agentes
+
+3) O fracasso do projeto VCF mostra que:
+A) muito dinheiro e grandes promessas não garantem entrega real
+B) projetos caros sempre são tecnicamente perfeitos
+C) basta contratar fornecedores maiores para resolver tudo
+D) sistemas críticos não devem ser modernizados
+
+4) O que a situação do projeto Sentinel em 2010 mostrava?
+A) Que o projeto estava atrasado, caro e longe de uma conclusão segura
+B) Que o projeto já estava finalizado e validado
+C) Que o principal problema era falta de interesse do cliente
+D) Que a documentação estava curta demais
+
+5) Qual é a principal crítica ao modelo em cascata?
+A) Ele supõe que tudo pode ser previsto e organizado linearmente desde o início
+B) Ele é rápido demais para projetos complexos
+C) Ele elimina completamente a documentação
+D) Ele impede qualquer tipo de cronograma
+
+6) Qual é a principal crítica aos gráficos de Gantt?
+A) podem transmitir uma falsa sensação de controle
+B) tornam o projeto automaticamente mais ágil
+C) impedem qualquer tipo de comunicação
+D) são úteis apenas em projetos esportivos
+
+7) O que caracteriza a ilusão de controle em um projeto?
+A) Dar mais atenção à aparência de organização do que à entrega real
+B) Medir frequentemente os resultados concretos
+C) Rever o plano com base em entregas funcionando
+D) Corrigir o rumo após feedback do cliente
+
+8) Qual é uma proposta central do Scrum?
+A) Trabalhar em ciclos curtos com inspeção e adaptação contínuas
+B) Fazer um plano completo e segui-lo sem mudanças
+C) Concentrar toda a validação no final do projeto
+D) Produzir o máximo de documentação antes de começar
+
+9) A ideia central do Scrum é:
+A) verificar com frequência se o time está na direção certa e ajustar rapidamente
+B) evitar qualquer mudança depois do início do projeto
+C) substituir equipes por ferramentas de controle
+D) eliminar totalmente as estimativas
+
+10) Qual alternativa expressa melhor um valor ágil?
+A) Responder à mudança é mais importante do que seguir cegamente o plano
+B) Documentação é sempre mais importante que produto funcionando
+C) O plano inicial nunca deve ser alterado
+D) Processos pesados devem vir antes das pessoas
+
+11) O caso do FBI mostra que adotar Scrum envolve:
+A) mudar também a estrutura e a lógica de gestão do trabalho
+B) apenas trocar os nomes das reuniões
+C) manter tudo igual e só acelerar prazos
+D) eliminar qualquer tipo de coordenação
+
+12) O capítulo critica a documentação excessiva porque ela:
+A) pode consumir esforço sem gerar valor prático para o projeto
+B) é sempre inútil em qualquer situação
+C) substitui totalmente a necessidade de software
+D) impede a existência de equipes multifuncionais
+
+13) O que significa priorizar por valor?
+A) Fazer primeiro o que gera maior impacto e utilidade
+B) Fazer primeiro o que é mais fácil, independentemente do valor
+C) Fazer todas as tarefas ao mesmo tempo
+D) Evitar qualquer escolha de prioridade
+
+14) Qual é a principal função dos Sprints?
+A) Organizar o trabalho em ciclos curtos com entregas verificáveis
+B) Aumentar a quantidade de papelada do projeto
+C) Adiar o contato com o cliente para o final
+D) Substituir totalmente o planejamento
+
+15) Por que mostrar e medir o que foi entregue ao final de cada ciclo é importante?
+A) Porque isso ajuda a equipe a aprender sua capacidade real e melhorar
+B) Porque isso elimina a necessidade de revisar o trabalho
+C) Porque isso evita qualquer mudança futura
+D) Porque isso serve apenas para fins burocráticos
+
+16) Qual deve ser um papel importante da gestão em um ambiente Scrum?
+A) Remover impedimentos que atrapalham o fluxo do trabalho
+B) Controlar cada passo da equipe em detalhes
+C) Exigir relatórios longos a todo momento
+D) Evitar contato com os problemas reais da execução
+
+17) O caso do FBI ajuda a mostrar que métodos ágeis:
+A) também podem ser aplicados em contextos críticos, desde que haja seriedade e controle de qualidade
+B) só servem para projetos simples e informais
+C) não funcionam quando há exigência de confiabilidade
+D) são incompatíveis com sistemas sensíveis
+
+18) Qual é a diferença entre entregar software e entregar valor?
+A) Entregar valor significa melhorar de fato o trabalho real da organização
+B) Entregar valor é apenas concluir o código no prazo
+C) Entregar valor é escrever mais documentação
+D) Entregar valor é aumentar o número de reuniões
+
+19) A metáfora do porco e da galinha destaca principalmente a diferença entre:
+A) envolvimento e comprometimento real
+B) tecnologia antiga e tecnologia nova
+C) planejamento e orçamento
+D) cliente interno e cliente externo
+
+20) Qual alternativa resume melhor a síntese da aula?
+A) Descobrir erros cedo ajuda a corrigir cedo
+B) O melhor projeto é o que nunca muda
+C) Planejamento detalhado elimina totalmente os riscos
+D) Falhas devem ser escondidas até o fim do projeto
+
+
+
+

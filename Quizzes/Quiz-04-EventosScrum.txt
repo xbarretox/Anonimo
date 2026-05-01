@@ -1,0 +1,71 @@
+Eventos do Scrum
+
+1. Os slides afirmam que a Sprint é o evento central do Scrum. Qual alternativa expressa melhor o sentido dessa afirmação?
+
+a) A Sprint funciona como o contêiner dos outros eventos, pois é dentro dela que acontecem planejamento, acompanhamento, revisão e melhoria
+b) A Sprint substitui todos os outros eventos, tornando desnecessárias as demais reuniões
+c) A Sprint é apenas o nome dado ao backlog usado pela equipe durante a execução
+d) A Sprint é um evento opcional, usado apenas quando o projeto está atrasado
+
+2. Durante o início de uma rodada, a equipe analisa a lista maior de tarefas do projeto e escolhe o que conseguirá fazer naquele período curto. Em qual evento isso ocorre principalmente?
+
+a) Na primeira parte do Sprint Planning, quando se decide quais tarefas entram na rodada
+b) Na Sprint Review, quando se escolhem as tarefas futuras com os stakeholders
+c) Na Retrospective, quando se reorganiza toda a lista principal do projeto
+d) No Daily Scrum, quando se redefine o escopo completo da Sprint
+
+3. Nos slides, a segunda parte do Sprint Planning tem uma diferença importante em relação à primeira. Qual é essa diferença?
+
+a) Nela, a equipe e o Scrum Master focam em como o trabalho será feito, e desse detalhamento nasce o Backlog da Sprint
+b) Nela, os stakeholders escolhem as tarefas mais urgentes e aprovam o cronograma final
+c) Nela, o Product Owner trabalha sozinho para dividir tecnicamente todas as tarefas
+d) Nela, ocorre a apresentação do que já foi concluído para validar o produto
+
+4. Uma equipe usa a reunião diária para discutir longamente problemas, revisar todo o planejamento do projeto e cobrar individualmente quem produziu menos. Segundo os slides, qual é a melhor avaliação dessa prática?
+
+a) Ela está inadequada, porque a Daily Scrum deve ser curta, servir para sincronização e não ter como objetivo vigiar pessoas
+b) Ela está correta, porque a Daily Scrum é a principal reunião de auditoria do Scrum
+c) Ela está correta, porque a função central da Daily Scrum é substituir a Sprint Review
+d) Ela está inadequada apenas porque a reunião diária deveria ocorrer uma vez por semana
+
+5. Qual alternativa representa melhor a razão dada nos slides para trabalhar em Sprints curtas em vez de esperar muito tempo para entregar tudo no final?
+
+a) Porque ciclos curtos ajudam a perceber erros mais cedo, corrigir mais rápido, aprender melhor e permitir acompanhamento pelos stakeholders
+b) Porque ciclos curtos eliminam completamente a necessidade de planejamento e priorização
+c) Porque ciclos curtos tornam desnecessária qualquer forma de revisão do que foi feito
+d) Porque ciclos curtos garantem que o produto final já estará perfeito desde a primeira entrega
+
+6. Uma equipe reserva uma pequena parte do tempo da Sprint para esclarecer tarefas, dividir tarefas grandes, tirar dúvidas e reorganizar prioridades. Com base nos slides, essa atividade corresponde a:
+
+a) Refinamento do Backlog do Produto, que usa cerca de 5% a 10% do tempo da Sprint para preparar melhor a lista futura
+b) Sprint Review, que usa 5% a 10% do tempo para avaliar o comportamento da equipe
+c) Daily Scrum, que usa 5% a 10% do tempo para reescrever o produto inteiro
+d) Retrospective, que usa 5% a 10% do tempo para escolher os stakeholders do próximo ciclo
+
+7. Em um projeto escolar, ao final da rodada a equipe mostra o que conseguiu fazer, recebe opiniões das pessoas interessadas e verifica se o trabalho está no caminho certo. Esse momento é melhor descrito como:
+
+a) Sprint Review, pois serve para apresentar resultados, ouvir opiniões e ajustar o rumo do projeto
+b) Sprint Retrospective, pois seu foco principal é discutir hábitos internos da equipe
+c) Daily Scrum, pois seu objetivo é sincronizar rapidamente o que cada pessoa fará naquele dia
+d) Refinamento do Backlog, pois nele a equipe detalha tarefas que ainda não começaram
+
+8. Qual alternativa mostra corretamente a diferença de foco entre Sprint Review e Sprint Retrospective, de acordo com os slides?
+
+a) A Review olha mais para o resultado e para o caminho do projeto; a Retrospective olha mais para o processo e para o jeito de trabalhar da equipe
+b) A Review e a Retrospective têm exatamente o mesmo objetivo, mudando apenas o nome
+c) A Review é para dividir tarefas futuras, e a Retrospective é para apresentar o incremento aos stakeholders
+d) A Review é focada só em culpar erros técnicos, e a Retrospective só em medir velocidade individual
+
+9. Os slides dizem que o Product Owner participa da primeira parte do Sprint Planning, mas não aparece na segunda. Qual alternativa explica melhor essa diferença?
+
+a) Porque a primeira parte envolve decidir o que entra na rodada, enquanto a segunda está mais focada em como a equipe realizará o trabalho
+b) Porque o Product Owner participa apenas de reuniões ligadas a problemas técnicos de implementação
+c) Porque o Product Owner só pode participar quando os stakeholders estiverem presentes
+d) Porque a segunda parte do planejamento acontece depois da Sprint Review
+
+10. Uma equipe terminou a Sprint e quer fazer uma conversa útil, madura e coerente com os slides. Qual alternativa representa melhor essa conversa?
+
+a) Discutir o que funcionou bem, o que deu errado e o que pode melhorar na próxima Sprint, sem focar em culpar pessoas
+b) Avaliar apenas se o produto ficou bonito, sem discutir organização, comunicação ou hábitos da equipe
+c) Reabrir toda a definição de prioridades do Product Backlog e cancelar automaticamente a próxima Sprint
+d) Usar a reunião para vigiar quem falou menos nas reuniões diárias e aplicar punições internas

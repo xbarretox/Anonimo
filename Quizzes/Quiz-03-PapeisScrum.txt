@@ -1,0 +1,76 @@
+Papéis do Scrum
+
+1. Em um projeto escolar, uma pessoa organiza as prioridades, mantém o foco no que precisa ser feito primeiro e cuida da lista principal de atividades do projeto. Qual papel ela está exercendo?
+
+a) Responsável pelo projeto (Product Owner)
+b) Facilitador da equipe (Scrum Master)
+c) Stakeholder principal
+d) Membro técnico da equipe sem função de priorização
+
+2. Uma equipe está confusa, esquecendo reuniões, com dificuldades de comunicação e sem seguir bem o processo de trabalho. Segundo os slides, quem deve atuar mais diretamente para recolocar o trabalho nos trilhos?
+
+a) Facilitador da equipe (Scrum Master)
+b) Stakeholder mais experiente
+c) Responsável pelo projeto (Product Owner), porque ele é o chefe da equipe
+d) Qualquer pessoa externa, desde que tenha autoridade formal
+
+3. Qual alternativa expressa melhor a ideia apresentada nos slides sobre a relação entre os três papéis do Scrum?
+
+a) Os papéis são diferentes, mas isso não significa que um manda nos outros; cada um ajuda de um jeito diferente
+b) O Product Owner manda, o Scrum Master fiscaliza e a equipe apenas executa ordens
+c) O Scrum Master é o chefe operacional, enquanto a equipe e o Product Owner o obedecem
+d) Os papéis existem apenas para dividir poder hierárquico dentro da equipe
+
+4. Em um projeto da turma, o grupo já sabe o que é mais importante fazer, mas ainda precisa decidir como construir o resultado, testar, corrigir e entregar algo pronto. Qual papel está mais diretamente ligado a essa execução?
+
+a) Equipe
+b) Stakeholders
+c) Product Owner
+d) Scrum Master como executor principal
+
+5. Um professor acompanha o projeto, quer que ele dê certo, avalia se o resultado está útil, mas não participa do trabalho diário de criação, montagem e teste. Nos slides, ele se encaixa melhor em qual categoria?
+
+a) Stakeholder
+b) Equipe
+c) Scrum Master
+d) Product Owner
+
+6. Qual situação abaixo representa um entendimento incorreto dos papéis do Scrum, segundo os slides?
+
+a) Tratar o Scrum Master como um chefe que comanda diretamente o trabalho da equipe
+b) Entender que o Product Owner ajuda a definir prioridades
+c) Reconhecer que a equipe participa ativamente da construção do resultado
+d) Considerar que stakeholders são interessados no resultado, sem realizar o trabalho diário
+
+7. Em uma feira escolar organizada com Scrum, o responsável pelo projeto diz que precisa decidir o que faz mais diferença, o que vem antes e o que deve receber foco primeiro. Essa fala está mais associada a qual responsabilidade?
+
+a) Definição de prioridades e cuidado com o backlog do produto
+b) Condução da Daily Scrum e remoção de obstáculos técnicos
+c) Execução direta das tarefas de montagem e teste
+d) Recebimento dos resultados ao final de cada sprint
+
+8. Qual alternativa mostra uma distinção correta entre Equipe e Stakeholders?
+
+a) A Equipe produz o que foi planejado; os Stakeholders se interessam pelo resultado, mas não fazem o trabalho diário
+b) A Equipe define sozinha as prioridades; os Stakeholders removem impedimentos
+c) A Equipe apenas recebe instruções; os Stakeholders executam as tarefas mais importantes
+d) A Equipe organiza o processo; os Stakeholders mantêm o backlog do produto
+
+9. Os slides dizem que a equipe não é formada por pessoas passivas esperando ordens. Qual conclusão é mais coerente com isso?
+
+a) No Scrum, a equipe pensa, decide, propõe soluções e executa o trabalho em colaboração
+b) No Scrum, a equipe apenas cumpre tarefas decididas integralmente pelo Scrum Master
+c) No Scrum, a equipe não participa da construção do resultado, apenas acompanha
+d) No Scrum, a equipe atua só no começo, e depois os stakeholders assumem
+
+10. Considere a seguinte sequência de afirmações:
+I. O Product Owner ajuda a priorizar.
+II. O Scrum Master ajuda o grupo a usar o Scrum corretamente.
+III. A Equipe constrói e entrega o resultado.
+IV. Os Stakeholders acompanham o resultado, mas não fazem o trabalho diário.
+Qual alternativa está totalmente de acordo com os slides?
+
+a) Todas as afirmações estão corretas
+b) Apenas I, II e III estão corretas
+c) Apenas II e IV estão corretas
+d) Apenas I e IV estão corretas

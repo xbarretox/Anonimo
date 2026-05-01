@@ -1,0 +1,73 @@
+Visão Geral do Scrum
+
+1. Uma equipe escolar decide organizar uma feira de tecnologia, mas resolve trabalhar durante dois meses sem reuniões curtas, sem revisar prioridades e sem mostrar nenhuma parte pronta até o final. Com base nos slides, qual princípio do Scrum está sendo mais diretamente ignorado?
+
+a) O trabalho em ciclos curtos com acompanhamento frequente e entrega de valor ao longo do processo
+b) A criação de documentos longos antes de qualquer ação prática
+c) A centralização das decisões em uma única pessoa
+d) A substituição das reuniões por mensagens ocasionais
+
+2. Em um projeto, existe uma lista grande com tudo o que pode ser feito. Depois, a equipe escolhe apenas uma parte dessa lista para a rodada atual. Qual alternativa interpreta corretamente essa diferença?
+
+a) A lista grande é o Product Backlog, e a sublista da rodada é o Sprint Backlog
+b) A lista grande é o Sprint Backlog, e a sublista da rodada é o Product Increment
+c) A lista grande é a Retrospective, e a sublista da rodada é a Review
+d) A lista grande é o cronograma do Scrum Master, e a sublista é a pauta dos Stakeholders
+
+3. Considere a seguinte situação: uma pessoa ajuda a decidir o que é mais importante fazer agora, enquanto outro grupo acompanha o projeto, opina e verifica se ele está útil. Segundo os slides, essa descrição corresponde, respectivamente, a:
+
+a) Responsável pelo projeto e stakeholders
+b) Scrum Master e equipe
+c) Stakeholders e Product Increment
+d) Equipe e Daily Scrum
+
+4. Qual alternativa mostra corretamente a diferença entre Sprint Review e Sprint Retrospective, de acordo com a lógica apresentada nos slides?
+
+a) A Review mostra o que foi feito; a Retrospective analisa como melhorar o trabalho da equipe
+b) A Review escolhe as tarefas do próximo ciclo; a Retrospective entrega a parte pronta do produto
+c) A Review substitui a Daily Scrum; a Retrospective substitui o planejamento
+d) A Review serve apenas para o Scrum Master; a Retrospective serve apenas para os stakeholders
+
+5. Na explicação da figura em dez passos, há dois momentos de planejamento antes do trabalho da Sprint propriamente dito. Qual alternativa resume melhor o papel desses dois momentos?
+
+a) Primeiro decide-se o que será feito na rodada; depois planeja-se como isso será executado, gerando o backlog da Sprint
+b) Primeiro entrega-se o incremento; depois decide-se o que talvez tenha sido feito
+c) Primeiro ocorre a retrospectiva; depois escolhem-se os stakeholders
+d) Primeiro a equipe conversa diariamente; depois define-se se haverá backlog
+
+6. Uma equipe está no meio da Sprint e usa um momento específico para melhorar a lista futura de atividades do projeto, sem necessariamente alterar a ideia de entrega real ao fim da rodada atual. Nos slides, esse momento é descrito como:
+
+a) Refinamento do backlog do produto, voltado a melhorar a lista futura
+b) Daily Scrum, voltado a substituir o backlog
+c) Sprint Review, voltado a eliminar a necessidade de planejamento
+d) Product Increment, voltado a registrar obstáculos
+
+7. Os slides afirmam que o Scrum não promete perfeição. Qual interpretação está mais alinhada a essa ideia?
+
+a) O Scrum busca melhorar continuamente, aprender com erros e manter o foco no que já foi feito e no que ainda falta fazer
+b) O Scrum elimina completamente atrasos, falhas e retrabalho
+c) O Scrum garante que toda decisão tomada pela equipe será correta
+d) O Scrum funciona apenas quando não há mudanças de prioridade
+
+8. Em um projeto da turma, as tarefas escolhidas para esta rodada são: montar a apresentação, preparar o convite e testar equipamentos. Se essas tarefas foram retiradas de uma lista maior do projeto, então esse conjunto corresponde a qual artefato?
+
+a) Sprint Backlog
+b) Product Increment
+c) Daily Scrum
+d) Sprint Review
+
+9. Observe a seguinte afirmação: O Scrum valoriza o esforço conjunto e reduz a dependência da ação isolada de uma pessoa. Qual alternativa melhor conecta essa ideia ao motivo do nome Scrum e à forma de trabalho apresentada?
+
+a) O nome vindo do rugby reforça cooperação, coordenação e movimento em equipe, o que combina com ciclos curtos, conversas frequentes e foco em valor
+b) O nome vindo do rugby mostra que o principal é força física individual para resolver rapidamente o projeto
+c) O nome vindo do rugby indica que o mais importante é competir internamente para ver quem produz mais
+d) O nome vindo do rugby foi escolhido apenas por soar moderno, sem relação com a dinâmica da equipe
+
+10. Qual sequência está mais coerente com a lógica geral dos slides sobre o funcionamento do Scrum?
+
+a) Criar uma lista ampla de atividades, escolher o que entra na rodada, planejar a execução, trabalhar na Sprint com conversas frequentes, entregar algo real, revisar e depois refletir sobre melhorias
+b) Fazer toda a entrega primeiro, depois criar a lista de atividades, pular as reuniões e finalizar com uma retrospectiva
+c) Começar pela retrospectiva, seguir para a review, então definir os papéis e só depois pensar no backlog
+d) Criar apenas uma lista fixa no início e mantê-la sem refinamento até o fim do projeto
+
+
